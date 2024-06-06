@@ -19,6 +19,6 @@
   - Search for "Adafruit NeoPixel" and install the library.
 
 ## Uploading the Firmware
-- Open the provided `.ino` file with the Arduino IDE.
+- Open the provided `ESP32Snake.ino` file with the Arduino IDE.
 - Select the correct port and board under `Tools` menu.
 - Click `Upload` to program your ESP32.
